@@ -8,3 +8,6 @@ Clone this repository and start exploring!
 
 ## Contributing
 Pull requests are welcome.
+
+## License
+MIT
